@@ -115,7 +115,7 @@ g_yiJieLv=70				--够了多少级才去刷异界
 --SetTaskShengJiData("a10q1",nil,"2_9_1",85)--滲血水道
 
 SetTaskShengJiData("a5q6",nil,"1_5_5",46,true)--做 到奇塔弗的受难 的时候刷纯净圣地到46级再进行下一任务，不开箱子
-SetTaskShengJiData("a9q3",nil,"2_9_1",64,true)--滲血水道练等，不开箱子
+SetTaskShengJiData("a9q3",nil,"2_9_1",67,true)--滲血水道练等，不开箱子
 
 --SetTaskMiGongData(taskClassName,taskIndex,migongIndex)--设置跑图时迷宫 taskClassName=任务类名 taskIndex=任务索引 nil为忽略，只匹配任务类名 migongIndex为迷宫索引填 1=第一次迷宫 2=第二次迷宫
 SetTaskMiGongData("a5q7",nil,1)--在第五章打奇塔弗前（奇塔弗的受難）做迷宫1
