@@ -3813,7 +3813,7 @@ Show # 藥劑 - 功能藥劑
     SetTextColor 255 255 255
     SetBackgroundColor 163 141 109
     SetBorderColor 255 255 255
-    SetFontSize 4
+    SetFontSize 30
     PlayAlertSound 9 200
     MinimapIcon 1 White Square
 
