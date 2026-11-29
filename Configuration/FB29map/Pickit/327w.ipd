@@ -160,7 +160,7 @@
 
 // ── 熱門中高價全域胸甲／飾品 ──
 [Type] == "Sage's Robe" && [Rarity] == "Unique" #    [UniqueName] == "Dialla's Malefaction" && 				[StashItem] == "true"//達拉的罪刑
-[Type] == "Devout Chainmail" && [Rarity] == "Unique" #    [UniqueName] == "The Fourth Vow" && 				[StashItem] == "true"//第四誓言
+//[Type] == "Devout Chainmail" && [Rarity] == "Unique" #    [UniqueName] == "The Fourth Vow" && 				[StashItem] == "true"//第四誓言
 [Type] == "Spidersilk Robe" && [Rarity] == "Unique" #    [UniqueName] == "The Covenant" && 				[StashItem] == "true"//誓約
 [Type] == "Saint's Hauberk" && [Rarity] == "Unique" #    [UniqueName] == "Doryani's Prototype" && 				[StashItem] == "true"//多里亞尼的原型
 [Type] == "Onyx Amulet" && [Rarity] == "Unique" #    [UniqueName] == "Astramentis" && 				[StashItem] == "true"//均衡之符
