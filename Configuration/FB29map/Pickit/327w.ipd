@@ -135,7 +135,7 @@
 [Type] == "Cloth Belt" && [Rarity] == "Unique" # [UniqueName] == "Prismweave" && [StashItem] == "true" //幻彩菱織 素布腰帶
 [Type] == "Primal Arrow Quiver" && [Rarity] == "Unique" # [UniqueName] == "The Poised Prism" && [StashItem] == "true" //優雅迷鏡 始祖箭袋
 [Type] == "Clasped Mitts" && [Rarity] == "Unique" # [UniqueName] == "Shadows and Dust" && [StashItem] == "true" //沙塵之影 環帶護手
-[Type] == "Ironscale Boots" && [Rarity] == "Unique" # [UniqueName] == "Dusktoe" && [StashItem] == "true" //迎暮 鐵影長靴
+//[Type] == "Ironscale Boots" && [Rarity] == "Unique" # [UniqueName] == "Dusktoe" && [StashItem] == "true" //迎暮 鐵影長靴
 //[Type] == "Empower Support" # [StashItem] == "true" //	//賦予輔助		存倉																																														
 [Type] == "Enlighten Support" # [StashItem] == "true" //	//啟蒙輔助		存倉	
 
