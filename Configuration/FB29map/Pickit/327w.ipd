@@ -116,8 +116,7 @@
 //[Type] == "Regal Shard" # [StashItem] == "true" //	//富豪石碎片		存倉																									
 //[Type] == "Veiled Chaos Orb" # [StashItem] == "true" //	//隱匿混沌石		存倉																									
 
-[Type] == "Empower Support" # [StashItem] == "true" //	//賦予輔助		存倉																																														
-[Type] == "Enlighten Support" # [StashItem] == "true" //	//啟蒙輔助		存倉		
+	
 
 //[Type] == "Humility" # [StashItem] == "true" //	謙遜 (9)	3	存倉		
 [Type] == "Brother's Gift" # [StashItem] == "true" // 兄弟之贈 有價
@@ -137,6 +136,8 @@
 [Type] == "Primal Arrow Quiver" && [Rarity] == "Unique" # [UniqueName] == "The Poised Prism" && [StashItem] == "true" //優雅迷鏡 始祖箭袋
 [Type] == "Clasped Mitts" && [Rarity] == "Unique" # [UniqueName] == "Shadows and Dust" && [StashItem] == "true" //沙塵之影 環帶護手
 [Type] == "Ironscale Boots" && [Rarity] == "Unique" # [UniqueName] == "Dusktoe" && [StashItem] == "true" //迎暮 鐵影長靴
+//[Type] == "Empower Support" # [StashItem] == "true" //	//賦予輔助		存倉																																														
+[Type] == "Enlighten Support" # [StashItem] == "true" //	//啟蒙輔助		存倉	
 
 // ==================== T2 地圖可自然掉落（高價全域傳奇） ====================
 [Type] == "Leather Belt" && [Rarity] == "Unique" #    [UniqueName] == "Headhunter" && 				[StashItem] == "true"//獵首
