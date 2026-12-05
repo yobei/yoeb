@@ -35,7 +35,7 @@ g_wenWuChangeTime=60*60  	        --間隔多久检测一次文物兑换 单位为秒
 g_needAutoSetBaoShi=true		--开启自动换宝石 true为换 nil或false为不换
 
 AddUseGoodsData("天賦之書")             --添加天赋之书
-g_yiJieLv=70			        --够了多少级才去刷异界
+g_yiJieLv=73			        --够了多少级才去刷异界
 
 g_needYongBingLv=85                --数字型 满多少级打佣兵玩法 nil为一直不打
 g_noUseMapLv=17		--不使用、不捡多少阶及以上的地图 nil或0为忽略 设置优先的地图除外
@@ -235,7 +235,7 @@ SetSaveIndex("SentinelDrone","1|4")
 --SetMapCfg("魔金宝库","Metadata/Items/Maps/MapWorldsVault",true,true,true,nil)
 --SetMapCfg("異蛛墓塚","Metadata/Items/Maps/MapWorldsArachnidTomb",true,true,true,nil)
 SetMapCfg("核心","Metadata/Items/Maps/MapWorldsCore",true,true,true,nil)
-SetMapCfg("巨坑","Metadata/Items/Maps/MapAtlasPit",true,true,true,nil)
+--SetMapCfg("巨坑","Metadata/Items/Maps/MapAtlasPit",true,true,true,nil)
 SetMapCfg("奇術秘殿","Metadata/Items/Maps/MapWorldsShrine",true,true,true,nil)
 --SetMapCfg("神域之殿","Metadata/Items/Maps/MapWorldsPalace",true,true,true,nil)
 --SetMapCfg("密林果園","Metadata/Items/Maps/MapWorldsOrchard",true,true,true,nil)
@@ -401,7 +401,7 @@ SetNotMapGoMap("2_9_1",10)	--无地图时刷血色通道
 --name=自己有的通货名 className=自己有的通货类名 cnt=够多少个触发 0或nil 不会触发 buyName=需要购买的物品名 buyClassName=需要购买的物品类名
 --g_buyNpcData={mapClassName="2_8_town",className="Metadata/NPC/Act8/ClarissaTown"}--将会在8章 2_8_town 此NPC下购买 name:卡爾麗莎 className:Metadata/NPC/Act8/ClarissaTown
 
-SetNeedBuyGoodsData("知识卷轴","Metadata/Items/Currency/CurrencyIdentification",nil,"卷轴","Metadata/Items/Currency/CurrencyPortal")
+--SetNeedBuyGoodsData("知识卷轴","Metadata/Items/Currency/CurrencyIdentification",nil,"卷轴","Metadata/Items/Currency/CurrencyPortal")
 --SetNeedBuyGoodsData("传送卷轴","Metadata/Items/Currency/CurrencyPortal",200,"蜕变石","Metadata/Items/Currency/CurrencyUpgradeToMagic")
 --SetNeedBuyGoodsData("蜕变石","Metadata/Items/Currency/CurrencyUpgradeToMagic",100,"增幅石","Metadata/Items/Currency/CurrencyAddModToMagic")
 --SetNeedBuyGoodsData("增幅石","Metadata/Items/Currency/CurrencyAddModToMagic",200,"改造石","Metadata/Items/Currency/CurrencyRerollMagic")
@@ -452,8 +452,8 @@ SetGoodsCaoZuo(nil,"0|2","蜕变石","Metadata/Items/Currency/CurrencyUpgradeToMagi
 SetGoodsCaoZuo(nil,"0|2","富豪石","Metadata/Items/Currency/CurrencyUpgradeMagicToRar")--富豪石
 
 SetGoodsCaoZuo(nil,"0|2","玻璃弹珠","Metadata/Items/Currency/CurrencyFlaskQuality")--
-SetGoodsCaoZuo(nil,"0|2","磨刀石","Metadata/Items/Currency/CurrencyWeaponQuality")--磨刀石不存
-SetGoodsCaoZuo(nil,"0|2","护甲片","Metadata/Items/Currency/CurrencyArmourQuality")--护甲片不存
+SetGoodsCaoZuo(nil,"0|1","磨刀石","Metadata/Items/Currency/CurrencyWeaponQuality")--磨刀石不存
+SetGoodsCaoZuo(nil,"0|1","护甲片","Metadata/Items/Currency/CurrencyArmourQuality")--护甲片不存
 
 SetGoodsCaoZuo(nil,"3",nil,"Metadata/Items/Currency/CurrencyUpgradeToRareAndSetSocketsShard",nil,nil,nil)--束縛石碎片
 SetGoodsCaoZuo(nil,"3",nil,"Metadata/Items/Currency/CurrencyUpgradeToRareAndSetSockets",nil,nil,nil)--束縛石
