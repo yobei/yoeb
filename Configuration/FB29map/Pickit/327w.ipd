@@ -138,6 +138,9 @@
 //[Type] == "Ironscale Boots" && [Rarity] == "Unique" # [UniqueName] == "Dusktoe" && [StashItem] == "true" //迎暮 鐵影長靴
 //[Type] == "Empower Support" # [StashItem] == "true" //	//賦予輔助		存倉																																														
 [Type] == "Enlighten Support" # [StashItem] == "true" //	//啟蒙輔助		存倉	
+[Type] == "Nightmare Bascinet" && [Rarity] == "Unique" # [UniqueName] == "Devoto's Devotion" && [StashItem] == "true" //德沃托的信念之盔 夢魘戰盔
+[Type] == "Viridian Jewel" && [Rarity] == "Unique" # [UniqueName] == "Lioneye's Fall" && [StashItem] == "true" //獅眼的隕落 翠綠珠寶
+
 
 // ==================== T2 地圖可自然掉落（高價全域傳奇） ====================
 [Type] == "Leather Belt" && [Rarity] == "Unique" #    [UniqueName] == "Headhunter" && 				[StashItem] == "true"//獵首
