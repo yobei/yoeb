@@ -133,7 +133,7 @@
 [Type] == "Paua Ring" && [Rarity] == "Unique" # [UniqueName] == "Perandus Signet" && [StashItem] == "true" //普蘭德斯之記 海靈戒指
 [Type] == "Two-Stone Ring" && [Rarity] == "Unique" # [UniqueName] == "The Taming" && [StashItem] == "true" //元素之章
 [Type] == "Cloth Belt" && [Rarity] == "Unique" # [UniqueName] == "Prismweave" && [StashItem] == "true" //幻彩菱織 素布腰帶
-[Type] == "Primal Arrow Quiver" && [Rarity] == "Unique" # [UniqueName] == "The Poised Prism" && [StashItem] == "true" //優雅迷鏡 始祖箭袋
+//[Type] == "Primal Arrow Quiver" && [Rarity] == "Unique" # [UniqueName] == "The Poised Prism" && [StashItem] == "true" //優雅迷鏡 始祖箭袋
 [Type] == "Clasped Mitts" && [Rarity] == "Unique" # [UniqueName] == "Shadows and Dust" && [StashItem] == "true" //沙塵之影 環帶護手
 //[Type] == "Ironscale Boots" && [Rarity] == "Unique" # [UniqueName] == "Dusktoe" && [StashItem] == "true" //迎暮 鐵影長靴
 //[Type] == "Empower Support" # [StashItem] == "true" //	//賦予輔助		存倉																																														
