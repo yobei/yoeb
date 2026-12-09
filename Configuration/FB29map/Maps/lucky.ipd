@@ -28,7 +28,7 @@
 // 0 Basic Settings
 
 // Upgrading Quality
-[Quality] <= "1" && [Rarity] == "Normal" # [UpgradeQuality] == "true"
+[Quality] <= "2" && [Rarity] == "Normal" # [UpgradeQuality] == "true"
 
 
 // Upgrade to RARE higher priority than Upgrade to Magic
@@ -40,9 +40,9 @@
 
 
 // Tiers to run (difficult to use since a Map can have multiple tiers)
-[MapTier] >= "1" && [Rarity] == "Rare" # [RunMap] == "true"
-[MapTier] >= "1" && [Rarity] == "Normal" # [RunMap] == "true"
-[MapTier] >= "1" && [Rarity] == "Magic" # [RunMap] == "true"
+[MapTier] >= "2" && [Rarity] == "Rare" # [RunMap] == "true"
+[MapTier] >= "2" && [Rarity] == "Normal" # [RunMap] == "true"
+[MapTier] >= "2" && [Rarity] == "Magic" # [RunMap] == "true"
 //   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 // 1 Map Types RunMap
 //   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
