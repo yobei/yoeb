@@ -130,44 +130,103 @@
 [Sockets] == "6" && [Linked] <= "6" && [Rarity] == "Rare" # [SellUnid] == "true"	//稀有六洞裝			//		
 [Sockets] == "6" && [Linked] <= "6" && [Rarity] == "Unique" # [SellUnid] == "true"	//稀有六洞裝			//	
 
-[Type] == "Paua Ring" && [Rarity] == "Unique" # [UniqueName] == "Perandus Signet" && [StashItem] == "true" //普蘭德斯之記 海靈戒指
-[Type] == "Two-Stone Ring" && [Rarity] == "Unique" # [UniqueName] == "The Taming" && [StashItem] == "true" //元素之章
-[Type] == "Cloth Belt" && [Rarity] == "Unique" # [UniqueName] == "Prismweave" && [StashItem] == "true" //幻彩菱織 素布腰帶
+//[Type] == "Paua Ring" && [Rarity] == "Unique" # [UniqueName] == "Perandus Signet" && [StashItem] == "true" //普蘭德斯之記 海靈戒指
+//[Type] == "Two-Stone Ring" && [Rarity] == "Unique" # [UniqueName] == "The Taming" && [StashItem] == "true" //元素之章
+//[Type] == "Cloth Belt" && [Rarity] == "Unique" # [UniqueName] == "Prismweave" && [StashItem] == "true" //幻彩菱織 素布腰帶
 //[Type] == "Primal Arrow Quiver" && [Rarity] == "Unique" # [UniqueName] == "The Poised Prism" && [StashItem] == "true" //優雅迷鏡 始祖箭袋
-[Type] == "Clasped Mitts" && [Rarity] == "Unique" # [UniqueName] == "Shadows and Dust" && [StashItem] == "true" //沙塵之影 環帶護手
+//[Type] == "Clasped Mitts" && [Rarity] == "Unique" # [UniqueName] == "Shadows and Dust" && [StashItem] == "true" //沙塵之影 環帶護手
 //[Type] == "Ironscale Boots" && [Rarity] == "Unique" # [UniqueName] == "Dusktoe" && [StashItem] == "true" //迎暮 鐵影長靴
 //[Type] == "Empower Support" # [StashItem] == "true" //	//賦予輔助		存倉																																														
 [Type] == "Enlighten Support" # [StashItem] == "true" //	//啟蒙輔助		存倉	
-[Type] == "Nightmare Bascinet" && [Rarity] == "Unique" # [UniqueName] == "Devoto's Devotion" && [StashItem] == "true" //德沃托的信念之盔 夢魘戰盔
+//[Type] == "Nightmare Bascinet" && [Rarity] == "Unique" # [UniqueName] == "Devoto's Devotion" && [StashItem] == "true" //德沃托的信念之盔 夢魘戰盔
 [Type] == "Viridian Jewel" && [Rarity] == "Unique" # [UniqueName] == "Lioneye's Fall" && [StashItem] == "true" //獅眼的隕落 翠綠珠寶
 
 
-// ==================== T2 地圖可自然掉落（高價全域傳奇） ====================
+
+[Type] == "Heavy Belt" && [Rarity] == "Unique" #    [UniqueName] == "Mageblood" && 				[StashItem] == "true"//魔血
+[Type] == "Onyx Amulet" && [Rarity] == "Unique" #    [UniqueName] == "Stranglegasp" && 				[StashItem] == "true"//扼殺之息
+[Type] == "Amethyst Flask" && [Rarity] == "Unique" #    [UniqueName] == "Progenesis" && 				[StashItem] == "true"//生育
+[Type] == "Topaz Ring" && [Rarity] == "Unique" #    [UniqueName] == "Nimis" && 				[StashItem] == "true"//尼米斯
+[Type] == "Karui Sceptre" && [Rarity] == "Unique" #    [UniqueName] == "Replica Maata's Teaching" && 				[StashItem] == "true"//贗品．瑪塔的教導
+[Type] == "Prismatic Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Emperor's Mastery" && 				[StashItem] == "true"//帝王的純熟
+[Type] == "Gold Flask" && [Rarity] == "Unique" #    [UniqueName] == "Wine of the Prophet" && 				[StashItem] == "true"//預言家之酒
+[Type] == "Ezomyte Tower Shield" && [Rarity] == "Unique" #    [UniqueName] == "The Surrender" && 				[StashItem] == "true"//降伏
+[Type] == "Soldier Boots" && [Rarity] == "Unique" #    [UniqueName] == "Replica Alberon's Warpath" && 				[StashItem] == "true"//贗品．阿爾貝隆的征途
 [Type] == "Leather Belt" && [Rarity] == "Unique" #    [UniqueName] == "Headhunter" && 				[StashItem] == "true"//獵首
+[Type] == "Triumphant Lamellar" && [Rarity] == "Unique" #    [UniqueName] == "Replica Farrul's Fur" && 				[StashItem] == "true"//贗品．費爾羅羽衣
+[Type] == "Prismatic Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Sublime Vision" && 				[StashItem] == "true"//崇高願景
+[Type] == "Quartz Flask" && [Rarity] == "Unique" #    [UniqueName] == "Soul Ripper" && 				[StashItem] == "true"//碎魂者
+[Type] == "Elder Sword" && [Rarity] == "Unique" #    [UniqueName] == "Replica Innsbury Edge" && 				[StashItem] == "true"//贗品．茵斯布雷之刃
+[Type] == "Cobalt Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Melding of the Flesh" && 				[StashItem] == "true"//血肉融合
+[Type] == "Crusader Boots" && [Rarity] == "Unique" #    [UniqueName] == "Death's Door" && 				[StashItem] == "true"//死亡大門
+[Type] == "Simple Robe" && [Rarity] == "Unique" #    [UniqueName] == "Skin of the Lords" && 				[StashItem] == "true"//君主之膚
+[Type] == "Girded Tower Shield" && [Rarity] == "Unique" #    [UniqueName] == "Svalinn" && 				[StashItem] == "true"//史瓦林
+[Type] == "Sulphur Flask" && [Rarity] == "Unique" #    [UniqueName] == "Bottled Faith" && 				[StashItem] == "true"//瓶中信仰
+[Type] == "Simple Robe" && [Rarity] == "Unique" #    [UniqueName] == "Skin of the Loyal" && 				[StashItem] == "true"//忠誠之膚
+[Type] == "Cobalt Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Rational Doctrine" && 				[StashItem] == "true"//理性主義
+[Type] == "Despot Axe" && [Rarity] == "Unique" #    [UniqueName] == "Kingmaker" && 				[StashItem] == "true"//王者之刃
+[Type] == "Greatwolf Talisman" && [Rarity] == "Unique" #    [UniqueName] == "Eyes of the Greatwolf" && 				[StashItem] == "true"//巨狼之眼
+[Type] == "Unset Amulet" && [Rarity] == "Unique" #    [UniqueName] == "Uul-Netol's Vow" && 				[StashItem] == "true"//烏爾尼多之誓
+[Type] == "Timeless Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Elegant Hubris" && 				[StashItem] == "true"//優雅的高傲
+[Type] == "Viridian Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Emperor's Wit" && 				[StashItem] == "true"//帝王的智慧
+[Type] == "Siege Axe" && [Rarity] == "Unique" #    [UniqueName] == "Soul Taker" && 				[StashItem] == "true"//開膛斧
+[Type] == "Vanguard Belt" && [Rarity] == "Unique" #    [UniqueName] == "Tides of Time" && 				[StashItem] == "true"//時間之潮
+[Type] == "Agate Amulet" && [Rarity] == "Unique" #    [UniqueName] == "Eternal Damnation" && 				[StashItem] == "true"//永恆的詛咒
+[Type] == "Necromancer Circlet" && [Rarity] == "Unique" #    [UniqueName] == "Sandstorm Visage" && 				[StashItem] == "true"//沙瀑面紗
+[Type] == "Carnival Armour" && [Rarity] == "Unique" #    [UniqueName] == "Stasis Prison" && 				[StashItem] == "true"//靜止牢籠
+[Type] == "Iron Flask" && [Rarity] == "Unique" #    [UniqueName] == "Olroth's Resolve" && 				[StashItem] == "true"//奧爾羅斯的決心
+[Type] == "Steel Kite Shield" && [Rarity] == "Unique" #    [UniqueName] == "Mahuxotl's Machination" && 				[StashItem] == "true"//瑪哈薩多的陰謀
+[Type] == "Sadist Garb" && [Rarity] == "Unique" #    [UniqueName] == "Doppelgänger Guise" && 				[StashItem] == "true"//達佩爾甘格偽裝
+[Type] == "Cabalist Regalia" && [Rarity] == "Unique" #    [UniqueName] == "The Apostate" && 				[StashItem] == "true"//叛教者
+[Type] == "Ancient Gauntlets" && [Rarity] == "Unique" #    [UniqueName] == "Hateforge" && 				[StashItem] == "true"//怨恨鍛造
+[Type] == "Sacrificial Garb" && [Rarity] == "Unique" #    [UniqueName] == "Shadowstitch" && 				[StashItem] == "true"//縫影
 [Type] == "Ring" && [Rarity] == "Unique" #    [UniqueName] == "Kalandra's Touch" && 				[StashItem] == "true"//卡蘭德之觸
-[Type] == "Paua Amulet" && [Rarity] == "Unique" #    [UniqueName] == "Defiance of Destiny" && 				[StashItem] == "true"//命運抗爭
+[Type] == "Studded Belt" && [Rarity] == "Unique" #    [UniqueName] == "Ynda's Stand" && 				[StashItem] == "true"//英達的小販
+[Type] == "Ruby Flask" && [Rarity] == "Unique" #    [UniqueName] == "Dying Sun" && 				[StashItem] == "true"//滅日
+[Type] == "Bismuth Flask" && [Rarity] == "Unique" #    [UniqueName] == "Oriath's End" && 				[StashItem] == "true"//奧瑞亞之終
+[Type] == "Timeless Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Lethal Pride" && 				[StashItem] == "true"//致命的驕傲
+[Type] == "Cobalt Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Grand Spectrum" && 				[StashItem] == "true"//巨光譜(鈷藍)
+[Type] == "Crimson Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Grand Spectrum" && 				[StashItem] == "true"//巨光譜(赤紅)
+[Type] == "Viridian Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Grand Spectrum" && 				[StashItem] == "true"//巨光譜(翠綠)
+[Type] == "Runic Crown" && [Rarity] == "Unique" #    [UniqueName] == "Cadigan's Crown" && 				[StashItem] == "true"//卡迪根皇冠
+[Type] == "Crimson Jewel" && [Rarity] == "Unique" #    [UniqueName] == "The Red Nightmare" && 				[StashItem] == "true"//赤影夢魘
+[Type] == "Leather Belt" && [Rarity] == "Unique" #    [UniqueName] == "Replica Headhunter" && 				[StashItem] == "true"//贗品．獵首
 [Type] == "Elegant Round Shield" && [Rarity] == "Unique" #    [UniqueName] == "The Squire" && 				[StashItem] == "true"//大地主
-[Type] == "Riveted Boots" && [Rarity] == "Unique" #    [UniqueName] == "Ralakesh's Impatience" && 				[StashItem] == "true"//芮勒蓋許的急躁
-[Type] == "Engraved Greatsword" && [Rarity] == "Unique" #    [UniqueName] == "Rakiata's Dance" && 				[StashItem] == "true"//拉奇亞塔之舞
-[Type] == "Champion Kite Shield" && [Rarity] == "Unique" #    [UniqueName] == "Aegis Aurora" && 				[StashItem] == "true"//曙光
-[Type] == "Turquoise Amulet" && [Rarity] == "Unique" #    [UniqueName] == "Badge of the Brotherhood" && 				[StashItem] == "true"//兄弟會徽章
+[Type] == "Silver Flask" && [Rarity] == "Unique" #    [UniqueName] == "Cinderswallow Urn" && 				[StashItem] == "true"//噬燼甕
+[Type] == "Viridian Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Unnatural Instinct" && 				[StashItem] == "true"//天性
+[Type] == "Vaal Rapier" && [Rarity] == "Unique" #    [UniqueName] == "Paradoxica" && 				[StashItem] == "true"//矛盾對決
+[Type] == "Carnal Armour" && [Rarity] == "Unique" #    [UniqueName] == "Replica Shroud of the Lightless" && 				[StashItem] == "true"//贗品．晦暗的屍布
+[Type] == "Iron Flask" && [Rarity] == "Unique" #    [UniqueName] == "Elixir of the Unbroken Circle" && 				[StashItem] == "true"//不破環之靈藥
+[Type] == "Prismatic Jewel" && [Rarity] == "Unique" #    [UniqueName] == "The Anima Stone" && 				[StashItem] == "true"//聚魂石
+[Type] == "Timeless Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Brutal Restraint" && 				[StashItem] == "true"//殘酷的紀律
+[Type] == "Viridian Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Transcendent Spirit" && 				[StashItem] == "true"//超凡之靈
+[Type] == "Crimson Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Dissolution of the Flesh" && 				[StashItem] == "true"//血肉溶解
+[Type] == "Paua Amulet" && [Rarity] == "Unique" #    [UniqueName] == "Defiance of Destiny" && 				[StashItem] == "true"//拒絕命運
+[Type] == "Siege Helmet" && [Rarity] == "Unique" #    [UniqueName] == "Kaom's Command" && 				[StashItem] == "true"//岡姆的命令
+[Type] == "Runic Gauntlets" && [Rarity] == "Unique" #    [UniqueName] == "Medved's Challenge" && 				[StashItem] == "true"//梅德偉的挑戰
+[Type] == "Crimson Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Forbidden Flame" && 				[StashItem] == "true"//禁忌烈焰
+[Type] == "Viridian Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Stormshroud" && 				[StashItem] == "true"//風暴籠罩
+[Type] == "Viridian Jewel" && [Rarity] == "Unique" #    [UniqueName] == "The Green Nightmare" && 				[StashItem] == "true"//碧影夢魘
+[Type] == "Vaal Regalia" && [Rarity] == "Unique" #    [UniqueName] == "The Queen's Hunger" && 				[StashItem] == "true"//女王的渴望
+[Type] == "Cobalt Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Forbidden Flesh" && 				[StashItem] == "true"//禁忌血肉
+[Type] == "Timeless Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Glorious Vanity" && 				[StashItem] == "true"//輝煌的虛榮
+[Type] == "Timeless Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Militant Faith" && 				[StashItem] == "true"//激進的信仰
+[Type] == "Prismatic Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Watcher's Eye" && 				[StashItem] == "true"//看守之眼
+[Type] == "Serpentine Staff" && [Rarity] == "Unique" #    [UniqueName] == "Cane of Kulemak" && 				[StashItem] == "true"//骷髏馬克的靈杖
+[Type] == "Legion Sword" && [Rarity] == "Unique" #    [UniqueName] == "The Saviour" && 				[StashItem] == "true"//救世主
+[Type] == "Seaglass Amulet" && [Rarity] == "Unique" #    [UniqueName] == "Whispers of Infinity" && 				[StashItem] == "true"//無盡低語
+[Type] == "Savant's Robe" && [Rarity] == "Unique" #    [UniqueName] == "Garb of the Ephemeral" && 				[StashItem] == "true"//無常禮袍
+[Type] == "Amethyst Ring" && [Rarity] == "Unique" #    [UniqueName] == "Coiling Whisper" && 				[StashItem] == "true"//盤繞細語
+[Type] == "Prismatic Ring" && [Rarity] == "Unique" #    [UniqueName] == "Circle of Ambition" && 				[StashItem] == "true"//野心之環
+[Type] == "Onyx Amulet" && [Rarity] == "Unique" #    [UniqueName] == "Presence of Chayula" && 				[StashItem] == "true"//夏烏拉之印
+[Type] == "Heavy Belt" && [Rarity] == "Unique" #    [UniqueName] == "String of Servitude" && 				[StashItem] == "true"//奴役之索
+[Type] == "Savant's Robe" && [Rarity] == "Unique" #    [UniqueName] == "Cloak of Tawm'r Isley" && 				[StashItem] == "true"//陶米兒艾斯理之袍
+[Type] == "Carnal Boots" && [Rarity] == "Unique" #    [UniqueName] == "Corpsewalker" && 				[StashItem] == "true"//行屍走肉
+[Type] == "Great Crown" && [Rarity] == "Unique" #    [UniqueName] == "Forbidden Shako" && 				[StashItem] == "true"//禁忌軍帽
+[Type] == "Carnal Armour" && [Rarity] == "Unique" #    [UniqueName] == "Replica Restless Ward" && 				[StashItem] == "true"//贗品．無盡之衛
+[Type] == "Crimson Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Apex Mode" && 				[StashItem] == "true"//巔峰模式
+[Type] == "Medium Cluster Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Megalomaniac" && 				[StashItem] == "true"//妄想症
+[Type] == "Crimson Jewel" && [Rarity] == "Unique" #    [UniqueName] == "The Red Dream" && 				[StashItem] == "true"//赤影夢境
+[Type] == "Crimson Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Transcendent Flesh" && 				[StashItem] == "true"//超凡之體
+[Type] == "Imperial Bow" && [Rarity] == "Unique" #    [UniqueName] == "Lioneye's Glare" && 				[StashItem] == "true"//獅眼的戰弓
 
-
-// ── 高價全域傳奇珠寶 ──
-[Type] == "Viridian Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Unnatural Instinct" && 				[StashItem] == "true"//超自然本能
-[Type] == "Viridian Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Stormshroud" && 				[StashItem] == "true"//風暴之罩
-[Type] == "Viridian Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Ancestral Vision" && 				[StashItem] == "true"//先祖的遠視
-[Type] == "Crimson Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Bloodnotch" && 				[StashItem] == "true"//血痕
-[Type] == "Crimson Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Immutable Force" && 				[StashItem] == "true"//不變之力
-[Type] == "Crimson Jewel" && [Rarity] == "Unique" #    [UniqueName] == "Inspired Learning" && 				[StashItem] == "true"//求知熱情
-
-// ── 熱門中高價全域胸甲／飾品 ──
-[Type] == "Sage's Robe" && [Rarity] == "Unique" #    [UniqueName] == "Dialla's Malefaction" && 				[StashItem] == "true"//達拉的罪刑
-//[Type] == "Devout Chainmail" && [Rarity] == "Unique" #    [UniqueName] == "The Fourth Vow" && 				[StashItem] == "true"//第四誓言
-[Type] == "Spidersilk Robe" && [Rarity] == "Unique" #    [UniqueName] == "The Covenant" && 				[StashItem] == "true"//誓約
-[Type] == "Saint's Hauberk" && [Rarity] == "Unique" #    [UniqueName] == "Doryani's Prototype" && 				[StashItem] == "true"//多里亞尼的原型
-[Type] == "Onyx Amulet" && [Rarity] == "Unique" #    [UniqueName] == "Astramentis" && 				[StashItem] == "true"//均衡之符
-
-// ==================== 高階圖備用（掉落等級 75+） ====================
-[Type] == "Heavy Belt" && [Rarity] == "Unique" #    [UniqueName] == "Mageblood" && 				[StashItem] == "true"//法師之血
-[Type] == "Gladiator Plate" && [Rarity] == "Unique" #    [UniqueName] == "The Brass Dome" && 				[StashItem] == "true"//黃銅穹頂
