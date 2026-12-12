@@ -75,7 +75,7 @@
 																						
 //	//常用通貨		存倉																									
 [Type] == "Chaos Orb" # [StashItem] == "true" //	//混沌石		存倉																									
-[Type] == "Jeweller's Orb" # [StashItem] == "true" //	//工匠石		存倉																									
+//[Type] == "Jeweller's Orb" # [StashItem] == "true" //	//工匠石		存倉																									
 [Type] == "Orb of Alchemy" # [StashItem] == "true" //	//點金石		存倉																									
 [Type] == "Orb of Alteration" # [StashItem] == "true" //	//改造石		存倉	
 [Type] == "Alteration Shard" # [StashItem] == "true" //	//改造石碎片		存倉																								
