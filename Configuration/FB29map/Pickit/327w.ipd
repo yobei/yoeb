@@ -158,7 +158,6 @@
 [Type] == "Embroidered Gloves" && [Rarity] == "Unique" #    [UniqueName] == "The Vixen's Entrapment" && 				[StashItem] == "true"//雌狐的圈套 (2D / 掉落物等36)
 [Type] == "Slaughter Knife" && [Rarity] == "Unique" #    [UniqueName] == "Bino's Kitchen Knife" && 				[StashItem] == "true"//比諾的廚刀 (2D / 掉落物等65)
 [Type] == "Hellion's Paw" && [Rarity] == "Unique" #    [UniqueName] == "Bloodseeker" && 				[StashItem] == "true"//嗜血之爪 (2D / 掉落物等62)
-[Type] == "Jasper Chopper" && [Rarity] == "Unique" #    [UniqueName] == "The Harvest" && 				[StashItem] == "true"//精華收割器 (2D / 掉落物等37)
 [Type] == "Karui Maul" && [Rarity] == "Unique" #    [UniqueName] == "Marohi Erqi" && 				[StashItem] == "true"//爾奇的巨靈之錘 (2D / 掉落物等57)
 [Type] == "Engraved Greatsword" && [Rarity] == "Unique" #    [UniqueName] == "Rakiata's Dance" && 				[StashItem] == "true"//萊基亞塔的舞步 (2D / 掉落物等48)
 
