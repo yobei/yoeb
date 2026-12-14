@@ -161,4 +161,17 @@
 [Type] == "Karui Maul" && [Rarity] == "Unique" #    [UniqueName] == "Marohi Erqi" && 				[StashItem] == "true"//爾奇的巨靈之錘 (2D / 掉落物等57)
 [Type] == "Engraved Greatsword" && [Rarity] == "Unique" #    [UniqueName] == "Rakiata's Dance" && 				[StashItem] == "true"//萊基亞塔的舞步 (2D / 掉落物等48)
 
+// ================= 3.30 綢帶 (Threads) =================
+[Type] == "Expedition Thread" # [StashItem] == "true" // 探險綢帶
+[Type] == "Abyss Thread" # [StashItem] == "true"      // 深淵綢帶
+[Type] == "Breach Thread" # [StashItem] == "true"     // 裂痕綢帶
+[Type] == "Ritual Thread" # [StashItem] == "true"     // 祭祀綢帶
+[Type] == "Ultimatum Thread" # [StashItem] == "true"  // 通牒綢帶
+[Type] == "Legion Thread" # [StashItem] == "true"     // 戰亂綢帶
+[Type] == "Blight Thread" # [StashItem] == "true"     // 凋落綢帶
+[Type] == "Bestiary Thread" # [StashItem] == "true"   // 獸獵綢帶
+[Type] == "Betrayal Thread" # [StashItem] == "true"   // 反叛綢帶
+[Type] == "Incursion Thread" # [StashItem] == "true"  // 穿越綢帶
+// [Type] == "Frayed Thread" # [StashItem] == "true"  // 磨損綢帶（不會在地圖自然掉落）
+
 
