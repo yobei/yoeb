@@ -46,6 +46,21 @@
 [Type] == "Map (Tier 4)" && [Rarity] == "Normal" # [StashItem] == "true"
 [Type] == "Map (Tier 4)" && [Rarity] == "Magic" # [StashItem] == "true"
 [Type] == "Map (Tier 4)" && [Rarity] == "Rare" # [StashItem] == "true"
+[Type] == "Map (Tier 5)" && [Rarity] == "Normal" # [StashItem] == "true"
+[Type] == "Map (Tier 5)" && [Rarity] == "Magic" # [StashItem] == "true"
+[Type] == "Map (Tier 5)" && [Rarity] == "Rare" # [StashItem] == "true"
+[Type] == "Map (Tier 6)" && [Rarity] == "Normal" # [StashItem] == "true"
+[Type] == "Map (Tier 6)" && [Rarity] == "Magic" # [StashItem] == "true"
+[Type] == "Map (Tier 6)" && [Rarity] == "Rare" # [StashItem] == "true"
+[Type] == "Map (Tier 7)" && [Rarity] == "Normal" # [StashItem] == "true"
+[Type] == "Map (Tier 7)" && [Rarity] == "Magic" # [StashItem] == "true"
+[Type] == "Map (Tier 7)" && [Rarity] == "Rare" # [StashItem] == "true"
+[Type] == "Map (Tier 8)" && [Rarity] == "Normal" # [StashItem] == "true"
+[Type] == "Map (Tier 8)" && [Rarity] == "Magic" # [StashItem] == "true"
+[Type] == "Map (Tier 8)" && [Rarity] == "Rare" # [StashItem] == "true"
+[Type] == "Map (Tier 9)" && [Rarity] == "Normal" # [StashItem] == "true"
+[Type] == "Map (Tier 9)" && [Rarity] == "Magic" # [StashItem] == "true"
+[Type] == "Map (Tier 9)" && [Rarity] == "Rare" # [StashItem] == "true"
 
 //[Type] == "Amethyst Flask"&& 		[ItemLevel] >= "50" && [ItemLevel] <="100" # [StashItem] == "true" //紫晶
 //[Type] == "Bismuth Flask"&& 		[ItemLevel] >= "85" && [ItemLevel] <="100" # [StashItem] == "true" //灰岩
